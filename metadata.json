@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Data Mapper",
+  "description": "An intelligent data transformation tool that uses AI to map and restructure Excel data into a desired format. Upload an Excel file, and the application will automatically resolve column headers, train on new variations, and unpivot the data into a standardized SAP-like vertical format.",
+  "requestFramePermissions": []
+}
